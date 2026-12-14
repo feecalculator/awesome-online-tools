@@ -454,5 +454,13 @@
     "name": "Destiny Matrix Calculator",
     "pricing": "Free",
     "url": "https://freedestinymatrixcalculator.com"
+  },
+  {
+    "name": "FeeCalc",
+    "url": "https://feecalculator.github.io/fee-calculator/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free eBay, Etsy and Amazon FBA fee and profit calculator for US and UK sellers.",
+    "featured": false
   }
 ]
